@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>밸리 클리닉 예약 문자 생성기</title>
+    <title>밸리 클리닉 예약 문자</title>
     <style>
         body {
             font-family: 'Malgun Gothic', sans-serif;
@@ -166,10 +166,10 @@
 <body>
 
 <div class="container">
-    <h2>💌 예약 문자 생성기</h2>
+    <h2>밸리 클리닉 예약 문자</h2>
     
     <div class="form-group">
-        <label>날짜 입력</label>
+        <label>날짜</label>
         <div class="date-input-group">
             <input type="number" id="month" placeholder="0" min="1" max="12" oninput="generateText()">
             <span class="date-label">월</span>
@@ -179,7 +179,7 @@
     </div>
     
     <div class="form-group">
-        <label>요일 선택</label>
+        <label>요일</label>
         <div class="day-btn-group">
             <button type="button" class="day-btn" onclick="selectDay('금')">금</button>
             <button type="button" class="day-btn" onclick="selectDay('토')">토</button>
@@ -187,16 +187,16 @@
     </div>
     
     <div class="form-group">
-        <label for="count">잔여 횟수 입력</label>
+        <label for="count">잔여 횟수</label>
         <input type="number" id="count" class="count-input" placeholder="0" min="0" oninput="generateText()">
     </div>
     
     <div class="btn-group">
-        <button class="action-btn btn-primary" onclick="copyText()">📋 복사하기</button>
-        <button class="action-btn btn-secondary" onclick="resetForm()">🔄 초기화</button>
+        <button class="action-btn btn-primary" onclick="copyText()">복사</button>
+        <button class="action-btn btn-secondary" onclick="resetForm()">초기화</button>
     </div>
 
-    <div class="preview-title">👀 복사될 내용 미리보기</div>
+    <div class="preview-title">👀 미리보기</div>
     <div class="preview-box" id="preview"></div>
 </div>
 
